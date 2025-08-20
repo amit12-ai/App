@@ -1,0 +1,9 @@
+Document of virtual environment and streamlit
+1. create the virtual environment
+--> python -m venv your environment
+2. Activate environment 
+--> yedi powersheel disable xa vane pahila yo pass garni 
+-->Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+->tespaxi activate =your environment/Scripts/activate
+3.to install requirement file
+--> pip install -r requirements.txt
